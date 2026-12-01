@@ -6,9 +6,9 @@ http://181.78.8.199:8000/play/a0b1/index.m3u8
 #EXTINF:0 type="stream" channelId="3746", ESPN 2 HD
 http://181.78.14.26:4000/play/a02p/index.m3u8
 #EXTINF:0 type="stream" channelId="357", ESPN 3 HD
-http://190.217.66.92:8000/play/a0q7/index.m3u8u?hls
+http://181.78.208.254:8080/play/a0is/index.m3u8
 #EXTINF:0 type="stream" channelId="1432", ESPN 4 HD
-http://190.217.66.92:8000/play/a0po/index.m3u8u?hls
+http://181.78.208.254:8080/play/a0in/index.m3u8
 #EXTINF:0 type="stream" channelId="-1", ESPN 5 HD
 http://190.60.48.151:8010/play/a07b/index.m3u8
 #EXTINF:0 type="stream" channelId="-1", ESPN 6 HD
@@ -18,13 +18,13 @@ http://181.78.8.199:8000/play/a08o/index.m3u8
 #EXTINF:0 type="stream" channelId="-1", D Sports FHD
 http://181.78.82.130:8000/play/a0r5/index.m3u8
 #EXTINF:0 type="stream" channelId="-1", D Sports FHD
-http://181.65.155.51:8000/play/a03w/index.m3u8
+http://191.97.62.126:9000/play/a0m8/index.m3u8
 #EXTINF:0 type="stream" channelId="-1", D Sports FHD
 http://181.66.249.246:8000/play/a0km/index.m3u8
 #EXTINF:0 type="stream" channelId="-1", D Sports FHD
 http://181.78.82.130:8000/play/a0r5/index.m3u8
 #EXTINF:0 type="stream" channelId="-1", D Sports 2 FHD
-http://181.78.82.130:8000/play/a0r4/index.m3u8
+http://191.97.62.126:9000/play/a0lv/index.m3u8
 #EXTINF:0 type="stream" channelId="-1", D Sports Plus HD
 http://181.78.82.130:8000/play/a0r4/index.m3u8
 #EXTINF:0 type="stream" channelId="4788", Win Sports HD
@@ -33,6 +33,7 @@ http://181.78.82.130:8000/play/a0qs/index.m3u8
 http://181.78.82.130:8000/play/a0ds/index.m3u8
 #EXTINF:0 type="stream" channelId="4789", Win Sports + HD
 http://181.78.82.130:8000/play/a0ds/index.m3u8
+
 
 
 
